@@ -20,7 +20,7 @@ What every project shares, and nothing a single one of them needs alone.
 - **Properties:** the compiler releases (21 for main, 25 for test), the `persistence.*` properties the test
   `persistence.xml` files read, the metamodel generator, the surefire and failsafe versions.
 - **`dependencyManagement`:** the bills of materials (`jakarta.jakartaee-bom`, `jinahyaee-bom-11`, `junit-bom`,
-  `mockito-bom`, `slf4j-bom`, `jackson-bom`), the Jakarta EE 11 providers and implementations, the JDBC drivers, and
+  `mockito-bom`, `slf4j-bom`, `jackson-bom`), the Jakarta EE 11 providers and implementations (not the JAXB runtime, which is Hibernate ORM's), the JDBC drivers, and
   the test libraries.
 - **`pluginManagement`:** the plugin versions, with the failsafe and JaCoCo executions every project uses, so that a
   project only declares the plugin.

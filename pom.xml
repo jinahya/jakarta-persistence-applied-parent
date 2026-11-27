@@ -40,6 +40,8 @@
     (jOOQ, geolatte, bit-io, ...) and the configuration of the plugins it runs.
 
     The versions follow PROJECTS_VERSIONS.asciidoc of the book's repository; change them there and here together.
+    An artifact a provider brings is left at the provider's version, never pinned over it here: the JAXB runtime is
+    Hibernate ORM's, so a project that uses it directly manages it itself.
   -->
   <properties>
     <!-- main sources on the LTS the projects support, tests on the one they build with -->
@@ -94,8 +96,6 @@
     <version.org.eclipse.parsson>1.1.9</version.org.eclipse.parsson>
     <!-- https://central.sonatype.com/artifact/org.eclipse.yasson/yasson/versions -->
     <version.org.eclipse.yasson>3.0.5</version.org.eclipse.yasson>
-    <!-- https://central.sonatype.com/artifact/org.glassfish.jaxb/jaxb-runtime/versions -->
-    <version.org.glassfish.jaxb>4.0.9</version.org.glassfish.jaxb>
 
     <!-- JDBC drivers, one version across every project -->
     <!-- https://central.sonatype.com/artifact/org.xerial/sqlite-jdbc/versions -->
@@ -218,11 +218,6 @@
         <groupId>org.eclipse.yasson</groupId>
         <artifactId>yasson</artifactId>
         <version>${version.org.eclipse.yasson}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.glassfish.jaxb</groupId>
-        <artifactId>jaxb-runtime</artifactId>
-        <version>${version.org.glassfish.jaxb}</version>
       </dependency>
 
       <!-- JDBC drivers -->

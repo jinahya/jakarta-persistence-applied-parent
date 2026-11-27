@@ -314,15 +314,9 @@
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-failsafe-plugin</artifactId>
           <version>${version.maven-failsafe}</version>
-          <!-- what every project's failsafe profile configures; a profile only declares the plugin -->
-          <executions>
-            <execution>
-              <goals>
-                <goal>integration-test</goal>
-                <goal>verify</goal>
-              </goals>
-            </execution>
-          </executions>
+          <!-- the configuration every project's failsafe profile uses; the executions stay in that profile, so
+               that a module which declares the plugin outside it, to configure it, runs no integration test unless
+               the profile is on -->
           <configuration>
             <includes>
               <include>**/*IT.java</include>

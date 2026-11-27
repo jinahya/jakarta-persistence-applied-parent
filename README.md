@@ -22,8 +22,8 @@ What every project shares, and nothing a single one of them needs alone.
 - **`dependencyManagement`:** the bills of materials (`jakarta.jakartaee-bom`, `jinahyaee-bom-11`, `junit-bom`,
   `mockito-bom`, `slf4j-bom`, `jackson-bom`), the Jakarta EE 11 providers and implementations (not the JAXB runtime,
   which is Hibernate ORM's), the JDBC drivers, and the test libraries.
-- **`pluginManagement`:** the plugin versions, with the failsafe and JaCoCo executions every project uses, so that a
-  project only declares the plugin.
+- **`pluginManagement`:** the plugin versions, with the JaCoCo executions and the failsafe configuration every project
+  uses. The failsafe executions stay in each project's `failsafe` profile, so that no integration test runs without it.
 - **`build/plugins`:** the enforcer rules: dependency convergence, Java 25, Maven 3.6.3, and existing profile ids.
 
 A project keeps in its own POM what is its own: its provider and generation profiles, its `failsafe` profile, the
